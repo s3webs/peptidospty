@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://s3webs.github.io/peptidospty/sitemap.xml
